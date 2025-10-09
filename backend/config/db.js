@@ -2,7 +2,7 @@ import mongoose from "mongoose";
 
 export const  connectDB = async () =>{
 
-    await mongoose.connect('mongodb+srv://sahilrashid10:sahilrashid10@cluster0.swxuogo.mongodb.net/food-del').then(()=>console.log("DB Connected"));
+    await mongoose.connect(MONGODB_URI).then(()=>console.log("DB Connected"));
    
 }
 
